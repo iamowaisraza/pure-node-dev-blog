@@ -1,0 +1,22 @@
+{
+  "name": "pure-node-devblog",
+  "version": "1.0.0",
+  "description": "A server-side rendered blog demonstrating core Node.js concepts: manual HTTP request/response handling, custom routing, file I/O, form parsing, and JSON data persistence—all without Express or templating libraries.",
+  "main": "server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --exec tsx src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "author": "Owais Raza",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
